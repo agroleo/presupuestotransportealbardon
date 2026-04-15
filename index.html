@@ -217,8 +217,8 @@ El relevamiento permitió identificar tres situaciones principales que afectan l
     <div class="flex flex-col md:flex-row gap-8 print:flex-col print:gap-4">
         
         <!-- Mapa -->
-        <div class="w-full md:w-1/2 h-80 print:h-56 print:w-full bg-gray-200 relative group cursor-pointer rounded-lg overflow-hidden border border-gray-300" onclick="document.getElementById('file-mapa').click()">
-            <img id="img-mapa" src="https://images.unsplash.com/photo-1524661135-423995f22d0b?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Mapa Satelital de Polígonos" class="w-full h-full object-cover">
+        <div class="w-full md:w-1/2 h-80 print:h-[500px] print:w-full bg-gray-200 relative group cursor-pointer rounded-lg overflow-hidden border border-gray-300 print:border-none print:bg-transparent" onclick="document.getElementById('file-mapa').click()">
+            <img id="img-mapa" src="https://images.unsplash.com/photo-1524661135-423995f22d0b?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Mapa Satelital de Polígonos" class="w-full h-full object-cover print:object-contain print:mx-auto">
             <input type="file" id="file-mapa" class="hidden" accept="image/*" onchange="previewImage(event, 'img-mapa')">
         </div>
         
