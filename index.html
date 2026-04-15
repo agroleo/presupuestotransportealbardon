@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Informe Técnico - Empresa de Transporte Albardón</title>
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+@media print {
+    body { background-color: white; }
+    .no-print { display: none; }
+    .print-break-inside-avoid { break-inside: avoid; }
+    .print-new-page { page-break-before: always; break-before: page; }
+    .shadow-xl, .shadow-md, .shadow-sm { box-shadow: none !important; border: 1px solid #e5e7eb; }
+    header { background-color: #166534 !important; color: white !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+</style>
+
+</head>
+
+<body class="bg-gray-50 text-gray-800 font-sans antialiased p-4 md:p-8">
+
+<div class="max-w-6xl mx-auto bg-white shadow-xl rounded-2xl overflow-hidden">
+
+<header class="bg-green-800 text-white p-8 md:p-12 relative overflow-hidden">
+    <div class="absolute top-0 right-0 opacity-10 pointer-events-none">
+        <svg width="400" height="400" fill="currentColor" viewBox="0 0 100 100">
+            <path d="M50 0C22.4 0 0 22.4 0 50s22.4 50 50 50 50-22.4 50-50S77.6 0 50 0zm0 90C27.9 90 10 72.1 10 50S27.9 10 50 10s40 17.9 40 40-17.9 40-40 40z"/>
+            <path d="M50 20c-16.5 0-30 13.5-30 30s13.5 30 30 30 30-13.5 30-30-13.5-30-30-30zm0 50c-11 0-20-9-20-20s9-20 20-20 20 9 20 20-9 20-20 20z"/>
+        </svg>
+    </div>
+    
+    <div class="relative z-10">
+        <div class="flex flex-col md:flex-row md:justify-between md:items-end">
+            <div>
+                <h1 class="text-3xl md:text-5xl font-bold mb-2">Informe Técnico de Relevamiento</h1>
+                <h2 class="text-xl md:text-2xl text-green-100 font-light tracking-wide">Diagnóstico de Áreas Verdes</h2>
+            </div>
+            <div class="mt-6 md:mt-0 text-right">
+                <svg class="w-12 h-12 inline-block opacity-80 mb-2 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>
+            </div>
+        </div>
+        
+        <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-4 text-sm font-medium border-t border-green-700 pt-6">
+            <div class="flex items-center space-x-2">
+                <svg class="w-5 h-5 text-green-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+                <span><strong>Cliente:</strong> Empresa de Transporte Albardón</span>
+            </div>
+            <div class="flex items-center space-x-2">
+                <svg class="w-5 h-5 text-green-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                <span><strong>Ubicación:</strong> Provincia de San Juan</span>
+            </div>
+            <div class="flex items-center space-x-2">
+                <svg class="w-5 h-5 text-green-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                <span><strong>Fecha:</strong> 15 de abril de 2026</span>
+            </div>
+            <div class="flex items-center space-x-2">
+                <svg class="w-5 h-5 text-green-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
+                <span><strong>Solicitado por:</strong> Alejandro Bustamante</span>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main class="p-8 md:p-12">
+
+<section class="mb-12">
+
+<h3 class="text-2xl font-bold text-green-800 border-b-2 border-green-200 pb-2 mb-2">
+1. Diagnóstico
+</h3>
+<h4 class="text-lg font-bold text-gray-600 mb-6 uppercase tracking-wide">
+Reseña del relevamiento visual
+</h4>
+
+<p class="text-gray-700 mb-8 font-medium text-lg">
+El relevamiento permitió identificar tres situaciones principales que afectan la uniformidad y densidad del césped del predio.
+</p>
+
+<!-- SITUACIÓN 1 -->
+
+<div class="mb-10 border rounded-xl shadow-sm overflow-hidden bg-white print-break-inside-avoid">
+    
+    <!-- Imágenes Situación 1 (2 imágenes) -->
+    <div class="h-64 sm:h-80 flex bg-gray-200 relative">
+        <!-- Mitad izquierda -->
+        <div class="w-1/2 h-full relative group cursor-pointer border-r border-white" onclick="document.getElementById('file-s1a').click()">
+            <img id="img-s1a" src="https://images.unsplash.com/photo-1592424001806-030a21da1b4b?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Situación 1 - Imagen A" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-black bg-opacity-50 flex flex-col items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 no-print">
+                <svg class="w-8 h-8 text-white mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                <span class="text-white font-semibold text-sm">Cargar imagen izquierda</span>
+            </div>
+            <input type="file" id="file-s1a" class="hidden" accept="image/*" onchange="previewImage(event, 'img-s1a')">
+        </div>
+        <!-- Mitad derecha -->
+        <div class="w-1/2 h-full relative group cursor-pointer" onclick="document.getElementById('file-s1b').click()">
+            <img id="img-s1b" src="https://images.unsplash.com/photo-1589923188900-85dae523342b?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Situación 1 - Imagen B" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-black bg-opacity-50 flex flex-col items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 no-print">
+                <svg class="w-8 h-8 text-white mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                <span class="text-white font-semibold text-sm">Cargar imagen derecha</span>
+            </div>
+            <input type="file" id="file-s1b" class="hidden" accept="image/*" onchange="previewImage(event, 'img-s1b')">
+        </div>
+    </div>
+
+    <div class="p-6">
+        <h4 class="text-xl font-bold text-green-800 mb-4">
+        Situación 1 – Acumulación de material vegetal
+        </h4>
+
+        <p class="text-gray-700 mb-2">
+        Se observa acumulación de material vegetal seco debajo de la superficie, generándose una capa entre lo superficial y el suelo.
+        </p>
+        <p class="text-gray-700 mb-4">
+        Esta situación dificulta la germinación de la semilla.
+        </p>
+        
+        <div class="bg-green-50 border-l-4 border-green-600 p-3 rounded">
+            <span class="font-bold text-green-800">Recomendación:</span>
+            <span class="text-green-900">realizar un corte de renovación más bajo y retirar el material vegetal antes de la resiembra.</span>
+        </div>
+    </div>
+</div>
+
+<!-- SITUACIÓN 2 -->
+
+<div class="mb-10 border rounded-xl shadow-sm overflow-hidden bg-white print-break-inside-avoid">
+    
+    <!-- Imágenes Situación 2 (1 imagen) -->
+    <div class="h-64 sm:h-80 bg-gray-200 relative group cursor-pointer" onclick="document.getElementById('file-s2').click()">
+        <img id="img-s2" src="https://images.unsplash.com/photo-1598462035312-320d7af4e300?ixlib=rb-1.2.1&auto=format&fit=crop&w=1200&q=80" alt="Situación 2 - Malezas" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-black bg-opacity-50 flex flex-col items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 no-print">
+            <svg class="w-10 h-10 text-white mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+            <span class="text-white font-semibold">Clic para cargar imagen</span>
+        </div>
+        <input type="file" id="file-s2" class="hidden" accept="image/*" onchange="previewImage(event, 'img-s2')">
+    </div>
+
+    <div class="p-6">
+        <h4 class="text-xl font-bold text-green-800 mb-4">
+        Situación 2 – Presencia de malezas
+        </h4>
+
+        <p class="text-gray-700 mb-4">
+        Alta presencia de diente de león y otras malezas de hoja ancha. Estas especies crecen porque hemos perdido plantas de césped previamente, lo que les permite ganar terreno por competencia.
+        </p>
+
+        <div class="bg-green-50 border-l-4 border-green-600 p-3 rounded">
+            <span class="font-bold text-green-800">Recomendación:</span>
+            <span class="text-green-900">realizar un corte general, controlar malezas sobre el rebrote activo y resembrar para aumentar la cobertura.</span>
+        </div>
+    </div>
+</div>
+
+<!-- SITUACIÓN 3 -->
+
+<div class="mb-10 border rounded-xl shadow-sm overflow-hidden bg-white print-break-inside-avoid">
+
+    <!-- Imágenes Situación 3 (3 imágenes) -->
+    <div class="h-48 sm:h-64 flex bg-gray-200 relative">
+        <!-- Izquierda (1/3) -->
+        <div class="w-1/3 h-full relative group cursor-pointer border-r border-white" onclick="document.getElementById('file-s3a').click()">
+            <img id="img-s3a" src="https://images.unsplash.com/photo-1500388487779-7a31dc15d97f?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" alt="Situación 3 - Imagen A" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-black bg-opacity-50 flex flex-col items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 no-print">
+                <svg class="w-6 h-6 text-white mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"></path></svg>
+                <span class="text-white font-semibold text-xs text-center px-1">Img 1</span>
+            </div>
+            <input type="file" id="file-s3a" class="hidden" accept="image/*" onchange="previewImage(event, 'img-s3a')">
+        </div>
+        <!-- Centro (1/3) -->
+        <div class="w-1/3 h-full relative group cursor-pointer border-r border-white" onclick="document.getElementById('file-s3b').click()">
+            <img id="img-s3b" src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" alt="Situación 3 - Imagen B" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-black bg-opacity-50 flex flex-col items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 no-print">
+                <svg class="w-6 h-6 text-white mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"></path></svg>
+                <span class="text-white font-semibold text-xs text-center px-1">Img 2</span>
+            </div>
+            <input type="file" id="file-s3b" class="hidden" accept="image/*" onchange="previewImage(event, 'img-s3b')">
+        </div>
+        <!-- Derecha (1/3) -->
+        <div class="w-1/3 h-full relative group cursor-pointer" onclick="document.getElementById('file-s3c').click()">
+            <img id="img-s3c" src="https://images.unsplash.com/photo-1558904541-efa843a96f0f?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" alt="Situación 3 - Imagen C" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-black bg-opacity-50 flex flex-col items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 no-print">
+                <svg class="w-6 h-6 text-white mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"></path></svg>
+                <span class="text-white font-semibold text-xs text-center px-1">Img 3</span>
+            </div>
+            <input type="file" id="file-s3c" class="hidden" accept="image/*" onchange="previewImage(event, 'img-s3c')">
+        </div>
+    </div>
+
+    <div class="p-6">
+        <h4 class="text-xl font-bold text-green-800 mb-4">
+        Situación 3 – Daños por manejo de corte
+        </h4>
+
+        <p class="text-gray-700 mb-4">
+        Es necesario fortalecer el trabajo con el maquinista, revisar la velocidad en la que cortamos el pasto y los microdesniveles que exponen la base del césped.
+        </p>
+
+        <div class="bg-green-50 border-l-4 border-green-600 p-3 rounded">
+            <span class="font-bold text-green-800">Recomendación:</span>
+            <span class="text-green-900">ajustar el manejo de corte y aprovechar para capacitar al encargado en la limpieza de los bordes, mejorando la estética de todo el predio.</span>
+        </div>
+    </div>
+</div>
+
+</section>
+
+<section class="bg-gray-50 p-6 md:p-8 rounded-xl border print-break-inside-avoid">
+
+<h3 class="text-2xl font-bold text-green-800 mb-4">
+Síntesis del diagnóstico
+</h3>
+
+<p class="text-gray-700 mb-3 text-lg">
+El césped base se encuentra funcional, aunque presenta:
+</p>
+<ul class="list-disc pl-8 space-y-2 text-gray-800 font-medium mb-5">
+    <li>Acumulación de material seco.</li>
+    <li>Presencia de malezas estacionales.</li>
+    <li>Heterogeneidad en la altura de corte.</li>
+</ul>
+<p class="text-gray-700 border-t border-gray-200 pt-4">
+En este contexto se recomienda implementar una resiembra invernal con Raygrass anual acompañada de ajustes en el manejo del mantenimiento.
+</p>
+
+</section>
+
+<!-- SECCIÓN: PROPUESTA -->
+<section class="mt-12 mb-8 print-break-inside-avoid">
+
+<h3 class="text-3xl font-bold text-green-800 border-b-2 border-green-200 pb-2 mb-6">
+3. Propuesta Técnica y Comercial
+</h3>
+
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+    
+    <!-- Bloque: Capacitación -->
+    <div class="bg-white border rounded-xl p-6 shadow-sm">
+        <div class="flex items-center space-x-3 mb-4">
+            <svg class="w-8 h-8 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+            <h4 class="text-xl font-bold text-gray-800">Capacitación y Manejo</h4>
+        </div>
+        <p class="text-gray-700 mb-3">
+        Proponemos una capacitación técnica para el personal de mantenimiento, enfocada en las necesidades reales del predio.
+        </p>
+        <ul class="list-disc pl-5 space-y-2 text-gray-700">
+            <li><strong>Objetivo:</strong> Mejorar el desempeño operativo y minimizar gastos futuros de recuperación.</li>
+            <li><strong>Gestión:</strong> Sistematización de intervenciones para aprovechar descuentos por compra anticipada de insumos.</li>
+            <li><strong>Acción inicial:</strong> Instrucción práctica en <em>perfilado sanitario y estético de bordes</em>, clave para la imagen institucional.</li>
+        </ul>
+    </div>
+
+    <!-- Bloque: Resiembra y Mejoras -->
+    <div class="bg-white border rounded-xl p-6 shadow-sm">
+        <div class="flex items-center space-x-3 mb-4">
+            <svg class="w-8 h-8 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>
+            <h4 class="text-xl font-bold text-gray-800">Intervenciones Agronómicas</h4>
+        </div>
+        <ul class="list-disc pl-5 space-y-3 text-gray-700">
+            <li><strong>Planificación de Resiembras:</strong> Resiembra de Raygrass (otoño-invierno) y refuerzo/resiembra de la pastura base (primavera).</li>
+            <li><strong>Nutrición:</strong> <span class="font-semibold text-green-700">No es necesaria</span> la fertilización en esta etapa de implantación.</li>
+            <li><strong>Diseño del paisaje:</strong> Se sugiere la incorporación de plantas ornamentales hidrófilas (tolerantes al anegamiento) en zonas de microdesnivel donde se acumula agua.</li>
+        </ul>
+    </div>
+</div>
+
+<!-- Bloque: Planimetría -->
+<div class="mb-8 border rounded-xl p-6 shadow-sm bg-white print-break-inside-avoid">
+    <h4 class="text-xl font-bold text-green-800 mb-4">Planimetría y Cálculo de Superficies</h4>
+    <div class="flex flex-col md:flex-row gap-8">
+        
+        <!-- Carga de Imagen Satelital -->
+        <div class="w-full md:w-1/2 h-80 bg-gray-200 relative group cursor-pointer rounded-lg overflow-hidden border border-gray-300" onclick="document.getElementById('file-mapa').click()">
+            <img id="img-mapa" src="https://images.unsplash.com/photo-1524661135-423995f22d0b?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Mapa Satelital de Polígonos" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-black bg-opacity-50 flex flex-col items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 no-print">
+                <svg class="w-10 h-10 text-white mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                <span class="text-white font-semibold">Clic para cargar imagen del mapa</span>
+            </div>
+            <input type="file" id="file-mapa" class="hidden" accept="image/*" onchange="previewImage(event, 'img-mapa')">
+        </div>
+        
+        <!-- Detalles de medición -->
+        <div class="w-full md:w-1/2 flex flex-col justify-center">
+            <p class="text-gray-700 mb-6 text-justify">Se realizó la medición satelital de los sectores a intervenir para calcular con exactitud los requerimientos de insumos (semillas) y mano de obra.</p>
+            <ul class="list-none space-y-3 text-gray-700 font-medium">
+                <li class="flex justify-between border-b border-gray-200 pb-1"><span>Sector 1:</span> <span>243.22 m²</span></li>
+                <li class="flex justify-between border-b border-gray-200 pb-1"><span>Sector 2:</span> <span>1556.37 m²</span></li>
+                <li class="flex justify-between border-b border-gray-200 pb-1"><span>Sector 3:</span> <span>926.69 m²</span></li>
+                <li class="flex justify-between border-b border-gray-200 pb-1"><span>Sector 4:</span> <span>536.12 m²</span></li>
+                <li class="flex justify-between border-b border-gray-200 pb-1"><span>Sector 5:</span> <span>83.38 m²</span></li>
+                <li class="flex justify-between border-b border-gray-200 pb-1"><span>Sector 6:</span> <span>162.94 m²</span></li>
+                <li class="flex justify-between text-green-800 font-bold text-xl pt-3"><span>Superficie Total:</span> <span>3508.72 m²</span></li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<!-- Bloque: Presupuesto Monetario -->
+<div class="bg-white border-2 border-green-800 rounded-xl overflow-hidden shadow-md print-break-inside-avoid">
+    <div class="bg-green-800 text-white p-4">
+        <h4 class="text-2xl font-bold text-center">Presupuesto Monetario</h4>
+    </div>
+    
+    <div class="p-6 md:p-8">
+        <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+                <thead>
+                    <tr class="border-b-2 border-gray-300 text-gray-700">
+                        <th class="py-3 px-4 font-bold uppercase tracking-wider text-sm">Concepto / Servicio</th>
+                        <th class="py-3 px-4 font-bold uppercase tracking-wider text-sm text-right">Cantidad / Sup.</th>
+                        <th class="py-3 px-4 font-bold uppercase tracking-wider text-sm text-right">Subtotal</th>
+                    </tr>
+                </thead>
+                <tbody class="text-gray-700">
+                    <!-- Fila 1: Semilla -->
+                    <tr class="border-b border-gray-200 hover:bg-gray-50">
+                        <td class="py-4 px-4">
+                            <div class="font-bold text-gray-800">Semilla Raygrass Anual</div>
+                            <div class="text-sm text-gray-500">Cálculo: 1 kg cada 30 m² ($2.900/kg)</div>
+                        </td>
+                        <td class="py-4 px-4 text-right">117 kg</td>
+                        <td class="py-4 px-4 text-right font-medium">$ 339.300</td>
+                    </tr>
+                    <!-- Fila 2: Herbicida -->
+                    <tr class="border-b border-gray-200 hover:bg-gray-50">
+                        <td class="py-4 px-4">
+                            <div class="font-bold text-gray-800">Herbicida Selectivo MCPA</div>
+                            <div class="text-sm text-gray-500">Control de hoja ancha en gramíneas. Dosis fraccionada extraída de presentación comercial (rendimiento 200 cc/20 ltr).</div>
+                        </td>
+                        <td class="py-4 px-4 text-right">1 ltr</td>
+                        <td class="py-4 px-4 text-right font-medium">$ 9.000</td>
+                    </tr>
+                    <!-- Fila 3: Mano de obra integral -->
+                    <tr class="border-b border-gray-200 hover:bg-gray-50">
+                        <td class="py-4 px-4">
+                            <div class="font-bold text-gray-800">Capacitación, ejecución de la siembra y mano de obra</div>
+                            <div class="text-sm text-gray-500">Ejecución de la siembra (3508.72 m²) y realización de perfilado estético de bordes, aprovechando la instancia para instrucción práctica del jardinero encargado.</div>
+                        </td>
+                        <td class="py-4 px-4 text-right">1 Servicio Integral</td>
+                        <td class="py-4 px-4 text-right font-medium">$ 80.000</td>
+                    </tr>
+                    <!-- Fila 4: Descuento -->
+                    <tr class="border-b border-gray-200 hover:bg-gray-50 text-green-700 bg-green-50/30">
+                        <td class="py-4 px-4">
+                            <div class="font-bold">Descuento Especial (10%)</div>
+                            <div class="text-sm">Bonificación aplicada sobre el total de la semilla</div>
+                        </td>
+                        <td class="py-4 px-4 text-right font-bold">- 10%</td>
+                        <td class="py-4 px-4 text-right font-bold">-$ 33.930</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr class="bg-gray-100">
+                        <td colspan="2" class="py-4 px-4 text-right font-bold text-xl text-gray-800">TOTAL PRESUPUESTADO <span class="text-sm font-normal text-gray-600 ml-1">(IVA incluido)</span>:</td>
+                        <td class="py-4 px-4 text-right font-bold text-xl text-green-700">$ 394.370</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+        
+        <div class="mt-6 bg-yellow-50 border-l-4 border-yellow-500 p-4 rounded text-gray-700 text-sm">
+            <p><strong>Nota importante:</strong> De ser aprobado este presupuesto, se hará entrega de una <strong>planificación detallada</strong> para el mes de implantación, la cual incluirá recomendaciones operativas día a día para mejorar la eficiencia del trabajo. Adicionalmente, le ofrecemos un <strong>diagnóstico gratis de eficiencia energética en el sistema de riego</strong> para evaluar posibles mejoras que impacten directamente en la rentabilidad de la empresa. Este servicio estará a cargo de <strong>MD Soluciones Sustentables</strong>.</p>
+        </div>
+    </div>
+</div>
+
+</section>
+
+<!-- SECCIÓN: CIERRE Y DESPEDIDA (Nueva Página) -->
+<section class="print-new-page pt-12 pb-8">
+    <div class="bg-white border-t-8 border-green-800 rounded-b-xl shadow-lg overflow-hidden">
+        
+        <div class="p-10 md:p-14">
+            <h3 class="text-3xl font-bold text-green-800 mb-6 text-center">
+                Gracias por llegar hasta aquí
+            </h3>
+            
+            <div class="space-y-5 text-gray-700 text-lg leading-relaxed text-justify">
+                <p>Agradecemos el tiempo dedicado a la lectura de este informe y la confianza depositada para evaluar el estado y manejo de las áreas verdes del predio.</p>
+                
+                <p>Desde <strong>Agroconsulta</strong> trabajamos para acompañar a empresas y productores en la mejora continua de sus sistemas productivos, integrando conocimiento técnico, eficiencia operativa y una visión de largo plazo basada en la sostenibilidad.</p>
+                
+                <p>En este camino impulsamos iniciativas vinculadas al manejo responsable de los recursos, la mejora de prácticas productivas y el fortalecimiento de vínculos entre empresas, promoviendo espacios de trabajo colaborativo como la comunidad <strong>+VOS</strong>, una red que busca compartir conocimiento, impulsar buenas prácticas y generar valor en el territorio.</p>
+                
+                <p>Creemos que los proyectos más valiosos se construyen con diálogo, aprendizaje y trabajo conjunto.</p>
+                
+                <p class="font-medium text-center text-green-900 pt-4">
+                    Quedamos a disposición para coordinar una reunión y conversar sobre los próximos pasos para la implementación de la propuesta presentada.
+                </p>
+            </div>
+        </div>
+
+        <!-- Zócalo Verde con Logos -->
+        <div class="bg-green-800 p-8 md:p-10 border-t border-green-900">
+            <div class="flex flex-col md:flex-row justify-center items-center gap-8 md:gap-16">
+                
+                <!-- Logo 1: Agroconsulta -->
+                <div class="w-40 h-24 relative group cursor-pointer bg-white/5 rounded-xl border border-dashed border-white/30 flex items-center justify-center hover:bg-white/10 transition-colors print:border-none print:bg-transparent" onclick="document.getElementById('file-logo1').click()">
+                    <img id="img-logo1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Logo Agroconsulta" class="max-w-full max-h-full object-contain p-2 relative z-10">
+                    <div class="absolute inset-0 flex flex-col items-center justify-center no-print text-white/60 group-hover:text-white transition-colors">
+                        <svg class="w-8 h-8 mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"></path></svg>
+                        <span class="font-semibold text-xs text-center px-2">Logo Agroconsulta</span>
+                    </div>
+                    <input type="file" id="file-logo1" class="hidden" accept="image/*" onchange="previewImage(event, 'img-logo1')">
+                </div>
+
+                <!-- Logo 2: Picasso -->
+                <div class="w-40 h-24 relative group cursor-pointer bg-white/5 rounded-xl border border-dashed border-white/30 flex items-center justify-center hover:bg-white/10 transition-colors print:border-none print:bg-transparent" onclick="document.getElementById('file-logo2').click()">
+                    <img id="img-logo2" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Logo Picasso" class="max-w-full max-h-full object-contain p-2 relative z-10">
+                    <div class="absolute inset-0 flex flex-col items-center justify-center no-print text-white/60 group-hover:text-white transition-colors">
+                        <svg class="w-8 h-8 mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"></path></svg>
+                        <span class="font-semibold text-xs text-center px-2">Logo Picasso</span>
+                    </div>
+                    <input type="file" id="file-logo2" class="hidden" accept="image/*" onchange="previewImage(event, 'img-logo2')">
+                </div>
+
+                <!-- Logo 3: +VOS -->
+                <div class="w-40 h-24 relative group cursor-pointer bg-white/5 rounded-xl border border-dashed border-white/30 flex items-center justify-center hover:bg-white/10 transition-colors print:border-none print:bg-transparent" onclick="document.getElementById('file-logo3').click()">
+                    <img id="img-logo3" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Logo +VOS" class="max-w-full max-h-full object-contain p-2 relative z-10">
+                    <div class="absolute inset-0 flex flex-col items-center justify-center no-print text-white/60 group-hover:text-white transition-colors">
+                        <svg class="w-8 h-8 mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"></path></svg>
+                        <span class="font-semibold text-xs text-center px-2">Logo +VOS</span>
+                    </div>
+                    <input type="file" id="file-logo3" class="hidden" accept="image/*" onchange="previewImage(event, 'img-logo3')">
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Botón de imprimir (se oculta al imprimir) -->
+<div class="text-center mt-10 mb-10 no-print">
+    <button onclick="window.print()" class="bg-green-700 hover:bg-green-800 text-white font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 ease-in-out transform hover:-translate-y-1 flex items-center justify-center mx-auto space-x-2">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2-2v4h10z"/></svg>
+        <span>Imprimir / Guardar como PDF</span>
+    </button>
+</div>
+
+</main>
+
+</div>
+
+<script>
+function previewImage(event, imageId) {
+    const file = event.target.files[0];
+    if (file) {
+        const reader = new FileReader();
+        reader.onload = function(e) {
+            document.getElementById(imageId).src = e.target.result;
+        }
+        reader.readAsDataURL(file);
+    }
+}
+</script>
+
+</body>
+</html>
